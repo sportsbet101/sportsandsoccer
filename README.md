@@ -1,1 +1,3 @@
-# sportsandsoccer
+-   [Sport Scores Live](https://sportscoreslive.com) --- live match scores
+-   [Soccer World Cup](https://soccerworldcup.net) --- global soccer championship
+-   [Soccer Betting Philippines](https://soccerbettingph.com) --- sports betting (football) Philippines
